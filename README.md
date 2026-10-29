@@ -5,6 +5,20 @@
 
 Play the preserved **Mega Man: Rush Marine** mobile game on modern Android with original BREW gameplay, audio, and touchscreen controls.
 
+## Play with Omni Player
+
+For a streamlined experience with **Mega Man: Rush Marine** and other supported mobile games together in one library, I recommend **Omni Player**.
+
+Omni includes this game's compatibility bridge. Load the complete matching English BREW v1.1.11 game ZIP, then launch it from your library.
+
+**[Download Omni Player](https://github.com/Wakkatobakka/Omni-Player/releases) · [Game files and setup guide](https://github.com/Wakkatobakka/Omni-Player/blob/main/GAME_GUIDE.md#mega-man-rush-marine)**
+
+Requires **Android 11+ / ARM64**. Original game files are not included.
+
+To use the dedicated standalone Rush Marine Bridge app, follow the instructions below.
+
+---
+
 ## Quick Start
 
 1. Open the [v0.1.2 Release](https://github.com/Wakkatobakka/Rush-Marine-Bridge/releases/tag/v0.1.2).
