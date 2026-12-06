@@ -1,8 +1,10 @@
 # Rush Marine Bridge
 
+[![Watch I Lost Mega Man’s Dog, the Rush Marine Bridge Short](Rush_Marine_Bridge_GitHub.jpg)](https://www.youtube.com/shorts/HUnA4XdTDsU)
+
 Play the preserved **Mega Man: Rush Marine** mobile game on modern Android with original BREW gameplay, audio, and touchscreen controls.
 
-**[Download v0.1.6 for Android](https://github.com/Wakkatobakka/Rush-Marine-Bridge/releases/download/v0.1.6/Rush_Marine_Bridge_v0.1.6.apk)** · [Release notes](https://github.com/Wakkatobakka/Rush-Marine-Bridge/releases/tag/v0.1.6)
+**[Download v0.1.6 for Android](https://github.com/Wakkatobakka/Rush-Marine-Bridge/releases/download/v0.1.6/Rush_Marine_Bridge_v0.1.6.apk)** · [Watch on YouTube](https://www.youtube.com/shorts/HUnA4XdTDsU) · [Release notes](https://github.com/Wakkatobakka/Rush-Marine-Bridge/releases/tag/v0.1.6)
 
 <img src="Rush_Marine_v0.1.6_Layout_Preview.png" alt="Rush Marine Bridge v0.1.6 layout preview with a blue control deck and red Fire button" width="320">
 
